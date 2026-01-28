@@ -1,0 +1,88 @@
+.container {
+  background: #F9FAFB;
+  display:flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  justify-content: center;
+  border: 1px solid rgba(0,0,0,.12);
+  border-radius: 14px;
+  padding: 20px;
+  width: min(900px, 92vw);
+  margin: 24px auto;
+}
+.header {
+  
+  background: dimgray;
+  display:flex;
+  flex-direction:column;
+  border-radius: 8px;
+  color: white;
+  padding-bottom: 10px;
+}
+
+h1{
+  text-align:center;
+}
+
+.title-card {
+  font-family: "proxima nova light", "Helvetica Neue", Helvetica, Arial, Sans-serif;
+  padding-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+}
+
+nav li a {
+  font-family: "proxima nova light", "Helvetica Neue", Helvetica, Arial, Sans-serif;
+  text-decoration: none;
+  color:white;
+  padding: 10px
+  
+}
+
+nav li a:hover{
+
+  border: 1px solid gray;
+  border-radius: 8px;
+}
+
+h2 {
+  line-height: 1.7;
+  font-family: Verdana, Arial, sans-serif;
+  text-align: center;  
+}
+
+p {
+  max-width: 650px;
+  margin: 0 auto 16px auto;
+  line-height: 1.7;
+  text-align: center;
+  font-family: "proxima nova light", "Helvetica Neue", Helvetica, Arial, Sans-serif;
+  color: #333333;
+}
+
+body {
+ background: linear-gradient(to bottom, #f3f4f6, #ffffff);
+}
+
+.img-container{
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.img-container img{
+  width: 260px;
+  height: 160px;
+  object-fit:contain;
+  border: 1px solid rgba(0,0,0,.15);
+  border-radius: 10px;
+  
+}
